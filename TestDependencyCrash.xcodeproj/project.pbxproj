@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AD22CB9E2ED60A98007163CE /* Dependencies in Frameworks */ = {isa = PBXBuildFile; productRef = AD22CB9D2ED60A98007163CE /* Dependencies */; };
+		AD22CBA02ED60A98007163CE /* DependenciesMacros in Frameworks */ = {isa = PBXBuildFile; productRef = AD22CB9F2ED60A98007163CE /* DependenciesMacros */; };
+		AD22CBA52ED60C37007163CE /* APIClientPackage in Frameworks */ = {isa = PBXBuildFile; productRef = AD22CBA42ED60C37007163CE /* APIClientPackage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		AD22CB802ED60A35007163CE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +58,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AD22CBA02ED60A98007163CE /* DependenciesMacros in Frameworks */,
+				AD22CBA52ED60C37007163CE /* APIClientPackage in Frameworks */,
+				AD22CB9E2ED60A98007163CE /* Dependencies in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +121,9 @@
 			);
 			name = TestDependencyCrash;
 			packageProductDependencies = (
+				AD22CB9D2ED60A98007163CE /* Dependencies */,
+				AD22CB9F2ED60A98007163CE /* DependenciesMacros */,
+				AD22CBA42ED60C37007163CE /* APIClientPackage */,
 			);
 			productName = TestDependencyCrash;
 			productReference = AD22CB722ED60A34007163CE /* TestDependencyCrash.app */;
@@ -195,6 +207,10 @@
 			);
 			mainGroup = AD22CB692ED60A34007163CE;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AD22CB9C2ED60A98007163CE /* XCRemoteSwiftPackageReference "swift-dependencies" */,
+				AD22CBA32ED60C37007163CE /* XCLocalSwiftPackageReference "APIClientPackage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AD22CB732ED60A34007163CE /* Products */;
 			projectDirPath = "";
@@ -329,7 +345,9 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -385,7 +403,9 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -578,6 +598,41 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AD22CBA32ED60C37007163CE /* XCLocalSwiftPackageReference "APIClientPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = APIClientPackage;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AD22CB9C2ED60A98007163CE /* XCRemoteSwiftPackageReference "swift-dependencies" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-dependencies";
+			requirement = {
+				kind = exactVersion;
+				version = 1.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AD22CB9D2ED60A98007163CE /* Dependencies */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD22CB9C2ED60A98007163CE /* XCRemoteSwiftPackageReference "swift-dependencies" */;
+			productName = Dependencies;
+		};
+		AD22CB9F2ED60A98007163CE /* DependenciesMacros */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AD22CB9C2ED60A98007163CE /* XCRemoteSwiftPackageReference "swift-dependencies" */;
+			productName = DependenciesMacros;
+		};
+		AD22CBA42ED60C37007163CE /* APIClientPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = APIClientPackage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AD22CB6A2ED60A34007163CE /* Project object */;
 }
